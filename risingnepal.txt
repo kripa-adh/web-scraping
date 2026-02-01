@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Divine home for Ganesh, Bhairav in the offing",
+        "author": null,
+        "published_date": null,
+        "content": "",
+        "url": "https://risingnepaldaily.com/news/74975",
+        "scraped_at": "2026-02-01T12:33:12.852522"
+    },
+    {
+        "title": "Nepal end T20 World Cup practice tour on high",
+        "author": null,
+        "published_date": null,
+        "content": "",
+        "url": "https://risingnepaldaily.com/news/74976",
+        "scraped_at": "2026-02-01T12:33:13.686692"
+    },
+    {
+        "title": "Minister for Communication and Information Technology resigns",
+        "author": null,
+        "published_date": null,
+        "content": "",
+        "url": "https://risingnepaldaily.com/news/74352",
+        "scraped_at": "2026-02-01T12:33:14.927151"
+    },
+    {
+        "title": "32 days to HoR elections: Ballot papers printed for 18 constituencies in 15 districts",
+        "author": null,
+        "published_date": null,
+        "content": "",
+        "url": "https://risingnepaldaily.com/news/74989",
+        "scraped_at": "2026-02-01T12:33:16.027675"
+    },
+    {
+        "title": "Over 400 thousand people in Sarlahi district to receive medication against elephantiasis",
+        "author": null,
+        "published_date": null,
+        "content": "",
+        "url": "https://risingnepaldaily.com/news/74906",
+        "scraped_at": "2026-02-01T12:33:16.947520"
+    }
+]
